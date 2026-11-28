@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Selezione Auto · Napoli (demo)</title>
+<meta name="description" content="Demo di restyling non ufficiale per Selezione Auto S.p.A., realizzata da CarlHost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#EAF1F5;--sky2:#DCE7EE;--ink:#10283A;--ink2:#0b1d2a;--yel:#E3B23C;--sea:#2F6FA0;--muted:#4f6474;--line:rgba(16,40,58,.13)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--sky);color:var(--ink);line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--yel);outline-offset:3px;border-radius:4px}
+.b{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1}
+.demo{background:var(--ink2);color:#b6c6d2;font-size:12.5px;text-align:center;padding:7px 14px}.demo b{color:#fff}.demo a{color:var(--yel)}
+.top{position:sticky;top:0;z-index:40;background:rgba(234,241,245,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1300px;margin:0 auto;padding:12px clamp(16px,4vw,44px);display:flex;justify-content:space-between;align-items:center}
+.logo{text-decoration:none;font-family:"Bodoni Moda";font-weight:700;font-size:22px;letter-spacing:.08em}
+.nav{display:flex;gap:2px;align-items:center}
+.nav a{text-decoration:none;font-size:14.5px;padding:9px 12px;border-radius:999px}
+.nav a:hover{background:var(--sky2)}
+.nav .wa{background:var(--ink);color:#fff;font-weight:700}
+@media(max-width:860px){.nav a:not(.wa){display:none}}
+.hero{position:relative;height:calc(100vh - 90px);min-height:600px;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(234,241,245,.92) 0%,rgba(234,241,245,.6) 34%,rgba(234,241,245,0) 60%)}
+.hc{position:absolute;left:clamp(16px,4vw,44px);top:50%;transform:translateY(-50%);max-width:600px;z-index:2}
+.hc h1{font-size:clamp(48px,6.4vw,104px)}
+.hc h1 i{font-style:italic;color:var(--sea)}
+.hc p{margin-top:20px;font-size:clamp(16px,1.3vw,19px);color:#2f4556;max-width:470px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:1.5px solid transparent}
+.btn.k{background:var(--ink);color:#fff}.btn.k:hover{background:var(--ink2)}
+.btn.y{background:var(--yel);color:var(--ink)}
+.btn.o{border-color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
+.btn svg{width:18px;height:18px}
+.h24{position:absolute;right:clamp(16px,4vw,44px);bottom:clamp(20px,5vh,46px);z-index:2;background:var(--ink);color:#fff;border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center}
+.h24 b{font-family:"Bodoni Moda";font-size:34px;color:var(--yel);line-height:1}
+.h24 span{font-size:13.5px;color:#c4d3de;max-width:180px;line-height:1.35}
+@media(max-width:760px){.h24{display:none}}
+.sec{max-width:1300px;margin:0 auto;padding:clamp(80px,10vw,140px) clamp(16px,4vw,44px)}
+.sec h2{font-size:clamp(40px,5.4vw,84px);max-width:900px}
+.sub{margin-top:16px;max-width:600px;font-size:clamp(16px,1.3vw,18.5px);color:#3b5163}
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.bd{border-radius:20px;padding:28px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--line)}
+.bd:first-child{background:var(--ink);color:#fff;border:0}
+.bd h3{font-family:"Bodoni Moda";font-weight:500;font-size:34px}
+.bd p{font-size:15px;color:var(--muted)}.bd:first-child p{color:#c4d3de}
+@media(max-width:860px){.brands{grid-template-columns:1fr}}
+.sedi{margin-top:44px;border-top:1.5px solid var(--ink)}
+.sd{display:grid;grid-template-columns:1.1fr 1.6fr auto auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.sd b{font-family:"Bodoni Moda";font-weight:500;font-size:24px}
+.sd span{color:var(--muted);font-size:14.5px}
+.sd a{text-decoration:none;font-weight:700;font-size:14.5px}
+.sd .m{border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:#fff}
+@media(max-width:760px){.sd{grid-template-columns:1fr auto}.sd span{grid-column:1/-1;order:3}.sd .m{display:none}}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.sv{background:var(--sky2);border-radius:18px;padding:24px}
+.sv b{display:block;font-family:"Bodoni Moda";font-size:26px;font-weight:500;margin-bottom:8px}
+.sv p{font-size:15px;color:#3b5163}
+.sv a{font-weight:700;text-decoration:none;color:var(--sea)}
+@media(max-width:860px){.svc{grid-template-columns:1fr}}
+.wa{background:var(--ink);color:#fff}
+.wa .sec{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.wa .sub{color:#c4d3de}
+.box{background:var(--ink2);border-radius:20px;padding:clamp(20px,3vw,28px)}
+.box .l{font-size:13px;color:#93aabb;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chips button{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:9px 14px;font-size:14.5px}
+.chips button.on{background:var(--yel);color:var(--ink);border-color:var(--yel);font-weight:700}
+.bub{background:#DCF8C6;color:#111b21;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:15px;margin-bottom:18px}
+@media(max-width:860px){.wa .sec{grid-template-columns:1fr}}
+footer{background:var(--ink2);color:#8fa5b5;font-size:13.5px}
+footer .in{max-width:1300px;margin:0 auto;padding:40px clamp(16px,4vw,44px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer b{color:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo"><b>Demo di restyling</b> non ufficiale per Selezione Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Sedi e servizi dal sito attuale.</div>
+<header class="top"><div class="in"><a class="logo" href="#top">SELEZIONE AUTO</a>
+  <nav class="nav" aria-label="Principale"><a href="#marchi">Marchi</a><a href="#sedi">Sedi</a><a href="#servizi">Servizi</a><a href="tel:+390812435111">081 243 5111</a><a class="wa" href="#whatsapp">WhatsApp</a></nav></div></header>
+<main id="top">
+<section class="hero" aria-label="Il golfo di Napoli">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="hc">
+    <h1 class="b rv">Mercedes-Benz, <i>con vista sul golfo.</i></h1>
+    <p class="rv">Selezione Auto è concessionaria Mercedes-Benz, smart e Geely a Napoli, Caserta e Salerno, con officina e un unico numero per prenotare l'assistenza.</p>
+    <div class="cta rv"><a class="btn k" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a><a class="btn o" href="#sedi">Le sedi</a></div>
+  </div>
+  <div class="h24"><b>H24</b><span>Servizio Mobilo Mercedes-Benz e smart, attivo giorno e notte</span></div>
+</section>
+
+<section class="sec" id="marchi">
+  <h2 class="b rv">Tre marchi, una selezione.</h2>
+  <div class="brands">
+    <div class="bd rv"><h3>Mercedes-Benz</h3><p>Vendita e assistenza a Napoli, Caserta e Salerno.</p></div>
+    <div class="bd rv"><h3>smart</h3><p>smart Center a Napoli e a Caserta.</p></div>
+    <div class="bd rv"><h3>Geely</h3><p>Il nuovo showroom in Via delle Repubbliche Marinare 4 a Napoli.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="sedi" style="padding-top:0">
+  <h2 class="b rv">Da Caserta a Salerno.</h2>
+  <div class="sedi rv" id="sl"></div>
+</section>
+
+<section class="sec" id="servizi" style="padding-top:0">
+  <h2 class="b rv">Assistenza senza pensieri.</h2>
+  <div class="svc">
+    <div class="sv rv"><b>Centro unico prenotazioni</b><p>Un solo numero per l'officina di Napoli, Caserta e Salerno.</p><p><a href="tel:+390816100406">081 610 0406</a></p></div>
+    <div class="sv rv"><b>Mobilo H24</b><p>Assistenza stradale attiva giorno e notte per Mercedes-Benz e smart.</p><p><a href="tel:008001777777">00 800 1 7777777</a></p></div>
+    <div class="sv rv"><b>Noleggio e leasing</b><p>Finanziamenti, noleggio, leasing e assicurazioni per guidare in tranquillità.</p></div>
+  </div>
+</section>
+
+<section class="wa" id="whatsapp"><div class="sec">
+  <div><h2 class="b">Scrivici, rispondiamo noi.</h2><p class="sub">Scegli marchio e richiesta: il messaggio arriva al WhatsApp Business di Selezione Auto, pronto da inviare.</p></div>
+  <div class="box">
+    <div class="l">Marchio</div><div class="chips" id="cB"><button class="on">Mercedes-Benz</button><button>smart</button><button>Geely</button></div>
+    <div class="l">Sede</div><div class="chips" id="cS"><button class="on">Napoli</button><button>Caserta</button><button>Salerno</button></div>
+    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on">un preventivo</button><button>un test drive</button><button>un appuntamento in officina</button></div>
+    <div class="bub" id="bub"></div>
+    <a class="btn y" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="in"><div><b>Selezione Auto S.p.A.</b><br>Via delle Repubbliche Marinare 2, Napoli · P.IVA 06196971219</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+<script>
+const S=[["Napoli","Mercedes-Benz e smart Center · Via delle Repubbliche Marinare 2","081 243 5111"],["Napoli Geely","Via delle Repubbliche Marinare 4","081 244 9643"],["Napoli Service","Via Stefano Barbato 4","081 610 0406"],["Caserta","Mercedes-Benz e smart Center · Via Provinciale Appia, loc. Ponteselice","0823 210 531"],["Salerno","Via San Leonardo 151","089 2093391"]];
+document.getElementById("sl").innerHTML=S.map(s=>`<div class="sd"><b>${s[0]}</b><span>${s[1]}</span><a href="tel:+39${s[2].replace(/\s/g,"")}">${s[2]}</a><a class="m" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Selezione Auto "+s[1].split("·").pop()+" "+s[0].split(" ")[0])}">Mappa</a></div>`).join("");
+let b="Mercedes-Benz",s="Napoli",w="un preventivo";
+function upd(){const t=`Salve, vorrei ${w} per ${b} presso la sede di ${s}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href="https://wa.me/393459756614?text="+encodeURIComponent(t);}
+[["cB",v=>b=v],["cS",v=>s=v],["cW",v=>w=v]].forEach(([id,f])=>document.getElementById(id).addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));f(x.textContent);upd();}));upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canvas=document.getElementById("gl");
+let r;try{r=new THREE.WebGLRenderer({canvas,antialias:true});}catch(e){}
+if(r){
+r.setPixelRatio(Math.min(devicePixelRatio,1.75));r.setClearColor(0xEAF1F5,1);
+const scene=new THREE.Scene();scene.fog=new THREE.Fog(0xEAF1F5,40,120);
+const cam=new THREE.PerspectiveCamera(38,1,.1,300);
+scene.add(new THREE.HemisphereLight(0xffffff,0x9fb3c2,1.4));const sun=new THREE.DirectionalLight(0xfff1d6,2.2);sun.position.set(30,30,10);scene.add(sun);
+// low-poly sea
+const seaG=new THREE.PlaneGeometry(200,200,80,80);seaG.rotateX(-Math.PI/2);const sp=seaG.attributes.position;const base=sp.array.slice();
+const sea=new THREE.Mesh(seaG,new THREE.MeshStandardMaterial({color:0x2F6FA0,flatShading:true,roughness:.35,metalness:.1}));scene.add(sea);
+// land arc (coast) and Vesuvius
+function hill(x,z){const vx=x-12,vz=z+26;const d=Math.hypot(vx,vz);let h=Math.max(0,1-d/16)*14;h-=Math.max(0,1-d/2.6)*3.2;
+ const sx=x-8,sz=z+30;const ds=Math.hypot(sx,sz);h=Math.max(h,Math.max(0,1-ds/14)*10.5);
+ const coast=z+18+Math.sin(x*.08)*4+(x>20?-(x-20)*.55:0);h+=coast<0?Math.min(6,-coast*.35)*(.6+.4*Math.sin(x*.7)*Math.cos(z*.5)):-1;
+ if(x>34){h+=Math.max(0,(x-34))*.25;} return h;}
+const lg=new THREE.PlaneGeometry(160,90,90,50);lg.rotateX(-Math.PI/2);lg.translate(0,0,-30);const lp=lg.attributes.position;
+for(let i=0;i<lp.count;i++){const x=lp.getX(i),z=lp.getZ(i);lp.setY(i,hill(x,z));}
+lg.computeVertexNormals();
+const cols=[];const c=new THREE.Color();for(let i=0;i<lp.count;i++){const y=lp.getY(i);if(y<.3)c.set(0xd9c79a);else if(y<4)c.set(0x7c8f5a);else if(y<9)c.set(0x6c6a5a);else c.set(0x5a5552);cols.push(c.r,c.g,c.b);}
+lg.setAttribute("color",new THREE.Float32BufferAttribute(cols,3));
+scene.add(new THREE.Mesh(lg,new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.9})));
+// town (pastel boxes along the shore)
+const pal=[0xE3B23C,0xD9826A,0xF1E6D2,0xC9A27A,0xE7CF9A,0xB4C7D3];const tb=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshStandardMaterial({flatShading:true,roughness:.8}),700);
+const m4=new THREE.Matrix4(),q=new THREE.Quaternion(),s3=new THREE.Vector3(),p3=new THREE.Vector3();let k=0;
+for(let i=0;i<4000&&k<700;i++){const x=-60+Math.random()*80,z=-18-Math.random()*14+Math.sin(x*.08)*4;const y=hill(x,z);if(y<.4||y>5)continue;const h=.8+Math.random()*2.2;s3.set(.8+Math.random()*.9,h,.8+Math.random()*.9);p3.set(x,y+h/2-.2,z);q.setFromAxisAngle(new THREE.Vector3(0,1,0),Math.random()*.6);m4.compose(p3,q,s3);tb.setMatrixAt(k,m4);c.set(pal[k%pal.length]);tb.setColorAt(k,c);k++;}
+tb.count=k;scene.add(tb);
+// sailboats
+const boats=[];for(let i=0;i<9;i++){const g=new THREE.Group();const hull=new THREE.Mesh(new THREE.BoxGeometry(1.4,.3,.5),new THREE.MeshStandardMaterial({color:0xffffff,flatShading:true}));hull.position.y=.15;g.add(hull);
+ const sail=new THREE.Mesh(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,.3,0),new THREE.Vector3(0,2.4,0),new THREE.Vector3(.9,.3,0)]),new THREE.MeshStandardMaterial({color:i%3?0xffffff:0xE3B23C,side:THREE.DoubleSide,flatShading:true}));sail.geometry.computeVertexNormals();g.add(sail);
+ g.position.set(-40+Math.random()*70,0,-8+Math.random()*28);g.rotation.y=Math.random()*6;scene.add(g);boats.push({g,sp:.2+Math.random()*.4,ph:Math.random()*6});}
+function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<760?55:38;cam.updateProjectionMatrix();}
+addEventListener("resize",resize);resize();
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
+const clock=new THREE.Clock();
+function frame(){const t=reduce?0:clock.getElapsedTime();
+ for(let i=0;i<sp.count;i++){const x=base[i*3],z=base[i*3+2];sp.setY(i,Math.sin(x*.35+t*.9)*.18+Math.cos(z*.3+t*.7)*.14);}sp.needsUpdate=true;seaG.computeVertexNormals();
+ boats.forEach(b=>{b.g.position.x+=Math.cos(b.g.rotation.y)*b.sp*.016;b.g.position.z-=Math.sin(b.g.rotation.y)*b.sp*.016;b.g.position.y=Math.sin(t*1.4+b.ph)*.12;b.g.rotation.z=Math.sin(t+b.ph)*.06;if(Math.abs(b.g.position.x)>60)b.g.rotation.y+=Math.PI;});
+ const a=reduce?0:Math.sin(t*.05)*.18;cam.position.set(-14+Math.sin(a)*20+mx*3,9+my*-2,34+Math.cos(a)*4);cam.lookAt(6,3.5,-20);
+ r.render(scene,cam);requestAnimationFrame(frame);}
+frame();
+}
+</script>
+</body>
+</html>
