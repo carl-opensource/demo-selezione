@@ -59,8 +59,8 @@ h3{font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .pick{display:flex;gap:10px;align-items:stretch;width:100%;max-width:640px}
 .pick .dd{flex:1}
 .pick a.cta{white-space:nowrap}
-.mname{font-family:Italiana,serif;font-size:30px;align-self:flex-start;margin:0 0 4px 2%;max-width:640px;width:100%}
-.mname small{display:block;font-family:Figtree,sans-serif;font-size:13px;color:rgba(255,255,255,.6)}
+.mname{text-shadow:0 2px 18px rgba(0,0,0,.7);font-family:Italiana,serif;font-size:34px;align-self:flex-start;margin:0 0 4px 2%;max-width:640px;width:100%}
+.mname small{display:block;font-family:Figtree,sans-serif;font-size:14px;font-weight:600;color:rgba(255,255,255,.85)}
 
 /* dropdown */
 .dd{position:relative}
@@ -304,7 +304,7 @@ function facade(){const c=document.createElement("canvas");c.width=1024;c.height
  x.fillStyle="rgba(240,226,200,.85)";x.fillRect(0,350,1024,18);x.fillRect(0,40,1024,14);x.fillRect(0,680,1024,16);
  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=THREE.RepeatWrapping;t.anisotropy=8;return t}
 const FT=facade();
-const facadeM=new THREE.MeshStandardMaterial({map:FT,roughness:.85,emissive:0xffffff,emissiveMap:FT,emissiveIntensity:.18});
+const facadeM=null;
 /* geometry: crossing dome on a drum, four glass barrel-vaulted arms */
 const RD=16,DRUM=6,SPR=20,ARM=60,RV=7.5,FH=SPR;
 const gal=new THREE.Group();scene.add(gal);
@@ -322,7 +322,7 @@ for(let k=0;k<4;k++){const arm=new THREE.Group();arm.rotation.y=k*Math.PI/2;gal.
  for(let z=RD;z<ARM;z+=2.4){const rib=new THREE.Mesh(new THREE.TorusGeometry(RV,.1,6,32,Math.PI),iron);rib.position.set(0,SPR,z);arm.add(rib)}
  for(let z=RD;z<ARM;z+=4.8){const pur=new THREE.Mesh(new THREE.BoxGeometry(.08,.08,4.8),iron);for(let j=1;j<6;j++){const a=j/6*Math.PI;const p=pur.clone();p.position.set(Math.cos(a)*RV,SPR+Math.sin(a)*RV,z+2.4);arm.add(p)}}
  const vg=new THREE.Mesh(new THREE.CylinderGeometry(RV,RV,ARM-RD,48,1,true,-Math.PI/2,Math.PI),glass);vg.rotation.x=-Math.PI/2;vg.position.set(0,SPR,(ARM+RD)/2);arm.add(vg);
- for(const sx of[-1,1]){const t=FT.clone();t.needsUpdate=true;t.repeat.set((ARM-RD)/9,1);const m=new THREE.MeshStandardMaterial({map:t,roughness:.85,emissive:0xffffff,emissiveMap:t,emissiveIntensity:.18});
+ for(const sx of[-1,1]){const t=FT.clone();t.needsUpdate=true;t.repeat.set((ARM-RD)/9,1);const m=new THREE.MeshStandardMaterial({map:t,roughness:.85,emissive:0xffffff,emissiveMap:t,emissiveIntensity:.1});
   const f=new THREE.Mesh(new THREE.PlaneGeometry(ARM-RD,FH),m);f.position.set(sx*RV,FH/2,(ARM+RD)/2);f.rotation.y=-sx*Math.PI/2;arm.add(f)}}
 /* corner facades closing the crossing */
 for(let k=0;k<4;k++){const a=k*Math.PI/2+Math.PI/4;const w=2*Math.sqrt(RD*RD-RV*RV)*.72;const t=FT.clone();t.needsUpdate=true;t.repeat.set(w/9,1);
