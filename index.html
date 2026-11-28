@@ -2,188 +2,362 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Selezione Auto · Napoli (demo)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="robots" content="noindex,nofollow">
+<title>Selezione Auto · Mercedes-Benz a Napoli, Caserta e Salerno (demo)</title>
 <meta name="description" content="Demo di restyling non ufficiale per Selezione Auto S.p.A., realizzata da CarlHost.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Figtree:wght@400..800&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#EAF1F5;--sky2:#DCE7EE;--ink:#10283A;--ink2:#0b1d2a;--yel:#E3B23C;--sea:#2F6FA0;--muted:#4f6474;--line:rgba(16,40,58,.13)}
+:root{--night:#0A0E18;--ink:#11151F;--paper:#F4F3F1;--silver:#C9CDD3;--muted:#626874;--line:rgba(17,21,31,.12);--r:14px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Manrope,system-ui,sans-serif;background:var(--sky);color:var(--ink);line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--yel);outline-offset:3px;border-radius:4px}
-.b{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1}
-.demo{background:var(--ink2);color:#b6c6d2;font-size:12.5px;text-align:center;padding:7px 14px}.demo b{color:#fff}.demo a{color:var(--yel)}
-.top{position:sticky;top:0;z-index:40;background:rgba(234,241,245,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .in{max-width:1300px;margin:0 auto;padding:12px clamp(16px,4vw,44px);display:flex;justify-content:space-between;align-items:center}
-.logo{text-decoration:none;font-family:"Bodoni Moda";font-weight:700;font-size:22px;letter-spacing:.08em}
-.nav{display:flex;gap:2px;align-items:center}
-.nav a{text-decoration:none;font-size:14.5px;padding:9px 12px;border-radius:999px}
-.nav a:hover{background:var(--sky2)}
-.nav .wa{background:var(--ink);color:#fff;font-weight:700}
-@media(max-width:860px){.nav a:not(.wa){display:none}}
-.hero{position:relative;height:calc(100vh - 90px);min-height:600px;overflow:hidden}
-#gl{position:absolute;inset:0;width:100%;height:100%}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(234,241,245,.92) 0%,rgba(234,241,245,.6) 34%,rgba(234,241,245,0) 60%)}
-.hc{position:absolute;left:clamp(16px,4vw,44px);top:50%;transform:translateY(-50%);max-width:600px;z-index:2}
-.hc h1{font-size:clamp(40px,5.2vw,86px)}
-.hc h1 i{font-style:italic;color:var(--sea)}
-.hc p{margin-top:20px;font-size:clamp(16px,1.3vw,19px);color:#2f4556;max-width:470px}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:1.5px solid transparent}
-.btn.k{background:var(--ink);color:#fff}.btn.k:hover{background:var(--ink2)}
-.btn.y{background:var(--yel);color:var(--ink)}
-.btn.o{border-color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
-.btn svg{width:18px;height:18px}
-.h24{position:absolute;right:clamp(16px,4vw,44px);bottom:clamp(20px,5vh,46px);z-index:2;background:var(--ink);color:#fff;border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center}
-.h24 b{font-family:"Bodoni Moda";font-size:34px;color:var(--yel);line-height:1}
-.h24 span{font-size:13.5px;color:#c4d3de;max-width:180px;line-height:1.35}
-@media(max-width:760px){.h24{display:none}}
-.sec{max-width:1300px;margin:0 auto;padding:clamp(80px,10vw,140px) clamp(16px,4vw,44px)}
-.sec h2{font-size:clamp(40px,5.4vw,84px);max-width:900px}
-.sub{margin-top:16px;max-width:600px;font-size:clamp(16px,1.3vw,18.5px);color:#3b5163}
-.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
-.bd{border-radius:20px;padding:28px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--line)}
-.bd:first-child{background:var(--ink);color:#fff;border:0}
-.bd h3{font-family:"Bodoni Moda";font-weight:500;font-size:34px}
-.bd p{font-size:15px;color:var(--muted)}.bd:first-child p{color:#c4d3de}
-@media(max-width:860px){.brands{grid-template-columns:1fr}}
-.sedi{margin-top:44px;border-top:1.5px solid var(--ink)}
-.sd{display:grid;grid-template-columns:1.1fr 1.6fr auto auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
-.sd b{font-family:"Bodoni Moda";font-weight:500;font-size:24px}
-.sd span{color:var(--muted);font-size:14.5px}
-.sd a{text-decoration:none;font-weight:700;font-size:14.5px}
-.sd .m{border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:#fff}
-@media(max-width:760px){.sd{grid-template-columns:1fr auto}.sd span{grid-column:1/-1;order:3}.sd .m{display:none}}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
-.sv{background:var(--sky2);border-radius:18px;padding:24px}
-.sv b{display:block;font-family:"Bodoni Moda";font-size:26px;font-weight:500;margin-bottom:8px}
-.sv p{font-size:15px;color:#3b5163}
-.sv a{font-weight:700;text-decoration:none;color:var(--sea)}
-@media(max-width:860px){.svc{grid-template-columns:1fr}}
-.wa{background:var(--ink);color:#fff}
-.wa .sec{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
-.wa .sub{color:#c4d3de}
-.box{background:var(--ink2);border-radius:20px;padding:clamp(20px,3vw,28px)}
-.box .l{font-size:13px;color:#93aabb;margin-bottom:8px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.chips button{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:9px 14px;font-size:14.5px}
-.chips button.on{background:var(--yel);color:var(--ink);border-color:var(--yel);font-weight:700}
-.bub{background:#DCF8C6;color:#111b21;border-radius:14px 14px 4px 14px;padding:14px 16px;font-size:15px;margin-bottom:18px}
-@media(max-width:860px){.wa .sec{grid-template-columns:1fr}}
-footer{background:var(--ink2);color:#8fa5b5;font-size:13.5px}
-footer .in{max-width:1300px;margin:0 auto;padding:40px clamp(16px,4vw,44px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
-footer b{color:#fff}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--silver);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.demo{position:relative;z-index:60;background:#000;color:#a6acb6;font-size:12.5px;text-align:center;padding:7px 16px}
+.demo a{color:#fff;text-decoration:underline}
+h1,h2{font-family:Italiana,serif;font-weight:400;letter-spacing:-.01em;line-height:1}
+h2{font-size:clamp(40px,5vw,68px)}
+h3{font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.lead{font-size:clamp(17px,1.35vw,19px);color:var(--muted);max-width:58ch}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .35s,top .2s}
+.nav.solid{background:rgba(10,14,24,.84);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3)}
+.nav-in{height:72px;display:flex;align-items:center;gap:28px;width:min(1320px,100% - 48px);margin-inline:auto;color:#fff}
+.logo{font-family:Italiana,serif;font-size:26px;letter-spacing:.16em}
+.logo small{display:block;font-family:Figtree,sans-serif;font-size:11px;letter-spacing:.04em;opacity:.6;margin-top:-2px}
+.nav ul{display:flex;gap:4px;list-style:none;margin-left:auto}
+.nav ul a{padding:9px 14px;border-radius:99px;font-size:15px;font-weight:550;opacity:.86;transition:background .2s}
+.nav ul a:hover{background:rgba(255,255,255,.1)}
+.cta{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:99px;background:#fff;color:var(--ink);font-weight:700;font-size:15px;transition:transform .25s,background .25s}
+.cta:hover{transform:translateY(-2px);background:var(--silver)}
+.cta svg{width:18px;height:18px}
+.cta.dk{background:var(--ink);color:#fff}
+.ghost{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:99px;border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:600;font-size:15px;transition:background .25s}
+.ghost:hover{background:rgba(255,255,255,.1)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.12)}
+.burger span{display:block;width:18px;height:2px;background:#fff;margin:4px auto}
+
+.hero{position:relative;height:100vh;min-height:720px;overflow:hidden;color:#fff;background:var(--night)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,14,24,.78),rgba(10,14,24,.2) 45%,rgba(10,14,24,0) 65%),linear-gradient(0deg,rgba(10,14,24,.85),rgba(10,14,24,0) 45%)}
+.hero-in{position:relative;z-index:3;height:100%;width:min(1320px,100% - 48px);margin-inline:auto;display:grid;grid-template-columns:1fr 1.1fr;align-items:end;gap:20px;padding:120px 0 36px}
+.hero h1{font-size:clamp(52px,min(6.4vw,11vh),108px);max-width:9ch}
+.hero p.sub{margin-top:20px;font-size:clamp(17px,1.3vw,19px);color:rgba(255,255,255,.76);max-width:40ch}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.show{position:relative;display:flex;flex-direction:column;align-items:flex-end}
+.stage{position:relative;width:100%;aspect-ratio:2.05;max-width:640px}
+.stage img{position:absolute;left:0;right:0;bottom:8%;margin:auto;width:92%;filter:drop-shadow(0 30px 30px rgba(0,0,0,.55));transition:opacity .45s,transform .7s cubic-bezier(.2,.7,.1,1)}
+.stage img.out{opacity:0;transform:translateX(-40px)}
+.stage img.pre{opacity:0;transform:translateX(40px)}
+.stage:after{content:"";position:absolute;left:8%;right:8%;bottom:6%;height:14%;background:radial-gradient(closest-side,rgba(255,236,200,.28),transparent);filter:blur(6px);z-index:-1}
+.pick{display:flex;gap:10px;align-items:stretch;width:100%;max-width:640px}
+.pick .dd{flex:1}
+.pick a.cta{white-space:nowrap}
+.mname{font-family:Italiana,serif;font-size:30px;align-self:flex-start;margin:0 0 4px 2%;max-width:640px;width:100%}
+.mname small{display:block;font-family:Figtree,sans-serif;font-size:13px;color:rgba(255,255,255,.6)}
+
+/* dropdown */
+.dd{position:relative}
+.ddb{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:12px 44px 12px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);text-align:left;position:relative;transition:border-color .2s,box-shadow .2s;color:var(--ink)}
+.ddb:hover{border-color:rgba(17,21,31,.3)}
+.ddb[aria-expanded=true]{border-color:var(--ink);box-shadow:0 0 0 4px rgba(17,21,31,.08)}
+.ddb small{font-size:12px;color:var(--muted);font-weight:600}
+.ddb b{font-size:15.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ddb svg{position:absolute;right:16px;top:50%;width:14px;height:14px;margin-top:-7px;transition:transform .3s}
+.ddb[aria-expanded=true] svg{transform:rotate(180deg)}
+.ddl{position:absolute;z-index:40;top:calc(100% + 8px);left:0;right:0;max-height:330px;overflow:auto;list-style:none;background:#fff;color:var(--ink);border-radius:14px;padding:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.5),0 0 0 1px var(--line);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top;pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.1,1)}
+.dd.up .ddl{top:auto;bottom:calc(100% + 8px);transform-origin:bottom}
+.dd.open .ddl{opacity:1;transform:none;pointer-events:auto}
+.ddl li{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:9px;cursor:pointer;font-weight:600;font-size:15px}
+.ddl li:hover,.ddl li.act{background:var(--paper)}
+.ddl li img{width:64px;height:32px;object-fit:contain;flex:none}
+.ddl li em{font-style:normal;font-size:12px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.ddl li svg{flex:none;width:16px;height:16px;opacity:0;margin-left:auto}
+.ddl li em+svg{margin-left:8px}
+.ddl li[aria-selected=true] svg{opacity:1}
+
+.sec{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:40px;flex-wrap:wrap}
+.head .lead{margin-top:14px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.1,1)}
+.rv.in{opacity:1;transform:none}
+
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.br{background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;gap:10px;min-height:220px}
+.br h3{font-family:Italiana,serif;font-weight:400;font-size:38px;letter-spacing:0}
+.br p{color:var(--muted);font-size:15.5px}
+.br small{margin-top:auto;font-weight:700;font-size:13px}
+
+.range{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.rc{background:#fff;border-radius:var(--r);padding:16px 16px 18px;box-shadow:0 1px 0 var(--line);text-align:left;transition:transform .3s,box-shadow .3s}
+.rc:hover{transform:translateY(-4px);box-shadow:0 1px 0 var(--line),0 26px 50px -30px rgba(17,21,31,.45)}
+.rc img{width:100%;aspect-ratio:2/1;object-fit:contain}
+.rc b{display:block;font-size:17px;margin-top:6px}
+.rc span{font-size:13px;color:var(--muted)}
+
+.sedi{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sd{background:#fff;border-radius:var(--r);padding:24px;box-shadow:0 1px 0 var(--line);display:flex;flex-direction:column;gap:8px}
+.sd h3{font-size:22px}
+.sd p{color:var(--muted);font-size:15px}
+.sd .ln{margin-top:auto;padding-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.sd .ln a{font-size:14px;font-weight:700;padding:9px 14px;border-radius:99px;border:1px solid var(--line);transition:background .2s,color .2s}
+.sd .ln a:hover{background:var(--ink);color:#fff}
+
+.svc{background:var(--night);color:#fff}
+.svc .lead{color:rgba(255,255,255,.7)}
+.sg{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+.sv{border-radius:var(--r);padding:26px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:8px;min-height:220px}
+.sv h3{font-size:21px}
+.sv p{color:rgba(255,255,255,.72);font-size:15px}
+.sv b{margin-top:auto;font-size:22px;letter-spacing:.01em}
+.sv.ph{padding:0;overflow:hidden;position:relative;border:0}
+.sv.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sv.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,14,24,.92) 25%,rgba(10,14,24,0) 70%)}
+.sv.ph div{position:relative;z-index:1;margin-top:auto;padding:26px;display:flex;flex-direction:column;gap:8px}
+
+.comp{background:#fff}
+.cgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
+.form{background:var(--paper);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.g3{display:grid;grid-template-columns:1fr 1fr;gap:12px}.g3 .dd:last-child{grid-column:span 2}
+.phone{background:var(--night);border-radius:16px;padding:18px}
+.phone .top{display:flex;align-items:center;gap:10px;font-size:13.5px;color:rgba(255,255,255,.7);margin-bottom:14px}
+.phone .top i{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:11px}
+.bubble{background:#005c4b;color:#e9fdf6;padding:12px 14px;border-radius:14px 14px 4px 14px;font-size:15px;line-height:1.45;margin-left:auto;max-width:88%}
+.route{font-size:13.5px;color:var(--muted)}
+.form .cta{justify-content:center}
+footer{background:#000;color:#9aa0aa;padding:56px 0 40px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+
+@media (max-width:1080px){
+ .hero-in{grid-template-columns:1fr;align-items:end}
+ .range{grid-template-columns:repeat(3,1fr)}
+ .sg{grid-template-columns:1fr 1fr}.sv.ph{grid-column:span 2;min-height:280px}
+}
+@media (max-width:820px){
+ .nav ul,.nav .cta{display:none}.burger{display:block}
+ .nav-in{height:64px;width:calc(100% - 32px)}
+ .nav.open ul{display:flex;position:absolute;top:64px;left:12px;right:12px;flex-direction:column;background:rgba(10,14,24,.97);border-radius:18px;padding:10px}
+ .wrap{width:calc(100% - 32px)}
+ .hero{height:auto;min-height:100svh}
+ .hero-in{width:calc(100% - 32px);padding:110px 0 24px;height:auto;min-height:100svh}
+ .hero h1{font-size:52px}
+ .pick{flex-direction:column}
+ .sec{padding:76px 0}
+ .brands{grid-template-columns:1fr}
+ .range{grid-template-columns:1fr 1fr}
+ .sedi{grid-template-columns:1fr}
+ .sg{grid-template-columns:1fr}.sv.ph{grid-column:auto}
+ .cgrid{grid-template-columns:1fr;gap:28px}
+ .g3{grid-template-columns:1fr}.g3 .dd:last-child{grid-column:auto}
+ .fg{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="demo"><b>Demo di restyling</b> non ufficiale per Selezione Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Sedi e servizi dal sito attuale.</div>
-<header class="top"><div class="in"><a class="logo" href="#top">SELEZIONE AUTO</a>
-  <nav class="nav" aria-label="Principale"><a href="#marchi">Marchi</a><a href="#sedi">Sedi</a><a href="#servizi">Servizi</a><a href="tel:+390812435111">081 243 5111</a><a class="wa" href="#whatsapp">WhatsApp</a></nav></div></header>
+<div class="demo">Demo di restyling non ufficiale per Selezione Auto S.p.A., realizzata da <a href="https://carlhost.com" target="_blank" rel="noopener">CarlHost</a>. Modelli, sedi e servizi dal sito attuale.</div>
+<header class="nav" id="nav">
+ <div class="nav-in">
+  <a class="logo" href="#top">SELEZIONE<small>Napoli, Caserta, Salerno</small></a>
+  <ul id="menu"><li><a href="#gamma">Gamma</a></li><li><a href="#marchi">Marchi</a></li><li><a href="#sedi">Sedi</a></li><li><a href="#servizi">Servizi</a></li></ul>
+  <a class="cta" href="#scrivi"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Scrivici</a>
+  <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false"><span></span><span></span></button>
+ </div>
+</header>
+
 <main id="top">
-<section class="hero" aria-label="Il golfo di Napoli">
-  <canvas id="gl" aria-hidden="true"></canvas>
-  <div class="hc">
-    <h1 class="b rv"><span style="white-space:nowrap">Mercedes-Benz,</span> <i>con vista sul golfo.</i></h1>
-    <p class="rv">Selezione Auto è concessionaria Mercedes-Benz, smart e Geely a Napoli, Caserta e Salerno, con officina e un unico numero per prenotare l'assistenza.</p>
-    <div class="cta rv"><a class="btn k" href="#whatsapp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Scrivici su WhatsApp</a><a class="btn o" href="#sedi">Le sedi</a></div>
+<section class="hero" id="hero">
+ <canvas id="gl" aria-hidden="true"></canvas>
+ <div class="hero-in">
+  <div>
+   <h1>Napoli ha scelto la sua stella.</h1>
+   <p class="sub">Selezione Auto è concessionaria Mercedes-Benz, smart e Geely a Napoli, Caserta e Salerno, con officina, Mobilo H24 e un unico numero per l'assistenza.</p>
+   <div class="acts"><a class="cta" href="#gamma">Scopri la gamma</a><a class="ghost" href="#sedi">Le sedi</a></div>
   </div>
-  <div class="h24"><b>H24</b><span>Servizio Mobilo Mercedes-Benz e smart, attivo giorno e notte</span></div>
+  <div class="show">
+   <div class="mname" id="mname">Classe E<small>Berlina</small></div>
+   <div class="stage"><img id="mimg" src="img/m_e.webp" alt="Mercedes-Benz Classe E"></div>
+   <div class="pick"><div class="dd up" id="ddM" data-label="Scegli il modello"></div><a class="cta" id="mwa" href="#" target="_blank" rel="noopener">Chiedi un preventivo</a></div>
+  </div>
+ </div>
 </section>
 
-<section class="sec" id="marchi">
-  <h2 class="b rv">Tre marchi, una selezione.</h2>
+<section class="sec" id="gamma">
+ <div class="wrap">
+  <div class="head"><div><h2 class="rv">Tutta la gamma, in sede.</h2><p class="lead rv">Tocca un modello per chiedere disponibilità e preventivo su WhatsApp.</p></div></div>
+  <div class="range" id="range"></div>
+ </div>
+</section>
+
+<section class="sec" id="marchi" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><div><h2 class="rv">Tre marchi, una selezione.</h2></div></div>
   <div class="brands">
-    <div class="bd rv"><h3>Mercedes-Benz</h3><p>Vendita e assistenza a Napoli, Caserta e Salerno.</p></div>
-    <div class="bd rv"><h3>smart</h3><p>smart Center a Napoli e a Caserta.</p></div>
-    <div class="bd rv"><h3>Geely</h3><p>Il nuovo showroom in Via delle Repubbliche Marinare 4 a Napoli.</p></div>
+   <article class="br rv"><h3>Mercedes-Benz</h3><p>Vendita e assistenza a Napoli, Caserta e Salerno.</p><small>Napoli, Caserta, Salerno</small></article>
+   <article class="br rv"><h3>smart</h3><p>smart Center a Napoli e a Caserta.</p><small>Napoli, Caserta</small></article>
+   <article class="br rv"><h3>Geely</h3><p>Il nuovo showroom in Via delle Repubbliche Marinare 4 a Napoli.</p><small>Napoli</small></article>
   </div>
+ </div>
 </section>
 
 <section class="sec" id="sedi" style="padding-top:0">
-  <h2 class="b rv">Da Caserta a Salerno.</h2>
-  <div class="sedi rv" id="sl"></div>
+ <div class="wrap">
+  <div class="head"><div><h2 class="rv">Da Caserta a Salerno.</h2></div></div>
+  <div class="sedi" id="sedil"></div>
+ </div>
 </section>
 
-<section class="sec" id="servizi" style="padding-top:0">
-  <h2 class="b rv">Assistenza senza pensieri.</h2>
-  <div class="svc">
-    <div class="sv rv"><b>Centro unico prenotazioni</b><p>Un solo numero per l'officina di Napoli, Caserta e Salerno.</p><p><a href="tel:+390816100406">081 610 0406</a></p></div>
-    <div class="sv rv"><b>Mobilo H24</b><p>Assistenza stradale attiva giorno e notte per Mercedes-Benz e smart.</p><p><a href="tel:008001777777">00 800 1 7777777</a></p></div>
-    <div class="sv rv"><b>Noleggio e leasing</b><p>Finanziamenti, noleggio, leasing e assicurazioni per guidare in tranquillità.</p></div>
+<section class="sec svc" id="servizi">
+ <div class="wrap">
+  <div class="head"><div><h2 class="rv">Assistenza senza pensieri.</h2></div></div>
+  <div class="sg">
+   <article class="sv ph rv"><img src="img/h1.webp" alt="Mercedes-Benz GLE con una coppia in viaggio" loading="lazy"><div><h3>Centro unico prenotazioni</h3><p style="color:rgba(255,255,255,.78)">Un solo numero per l'officina di Napoli, Caserta e Salerno.</p><b>081 610 0406</b></div></article>
+   <article class="sv rv"><h3>Mobilo H24</h3><p>Assistenza stradale attiva giorno e notte per Mercedes-Benz e smart.</p><b>00 800 1 7777777</b></article>
+   <article class="sv rv"><h3>Noleggio e leasing</h3><p>Finanziamenti, noleggio, leasing e assicurazioni per guidare in tranquillità.</p><b style="font-size:16px"><a href="#scrivi">Chiedi un'offerta</a></b></article>
   </div>
+ </div>
 </section>
 
-<section class="wa" id="whatsapp"><div class="sec">
-  <div><h2 class="b">Scrivici, rispondiamo noi.</h2><p class="sub">Scegli marchio e richiesta: il messaggio arriva al WhatsApp Business di Selezione Auto, pronto da inviare.</p></div>
-  <div class="box">
-    <div class="l">Marchio</div><div class="chips" id="cB"><button class="on">Mercedes-Benz</button><button>smart</button><button>Geely</button></div>
-    <div class="l">Sede</div><div class="chips" id="cS"><button class="on">Napoli</button><button>Caserta</button><button>Salerno</button></div>
-    <div class="l">Mi serve</div><div class="chips" id="cW"><button class="on">un preventivo</button><button>un test drive</button><button>un appuntamento in officina</button></div>
-    <div class="bub" id="bub"></div>
-    <a class="btn y" id="go" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
+<section class="sec comp" id="scrivi">
+ <div class="wrap cgrid">
+  <div><h2 class="rv">Scrivici, rispondiamo noi.</h2><p class="lead rv" style="margin-top:16px">Scegli marchio, richiesta e sede: il messaggio arriva al WhatsApp Business di Selezione Auto, pronto da inviare.</p></div>
+  <div class="form rv">
+   <div class="g3"><div class="dd" id="ddB" data-label="Marchio"></div><div class="dd" id="ddR" data-label="Mi serve"></div><div class="dd" id="ddS" data-label="Sede"></div></div>
+   <div class="phone"><div class="top"><i>SA</i><span>Selezione Auto</span></div><div class="bubble" id="bubble"></div></div>
+   <p class="route">Arriva al WhatsApp Business di Selezione Auto.</p>
+   <a class="cta dk" id="send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Apri WhatsApp</a>
   </div>
-</div></section>
+ </div>
+</section>
 </main>
-<footer><div class="in"><div><b>Selezione Auto S.p.A.</b><br>Via delle Repubbliche Marinare 2, Napoli · P.IVA 06196971219</div><div><b>Questa è una demo</b><br>Restyling dimostrativo non ufficiale, realizzato da CarlHost. Non indicizzato.</div></div></footer>
+<footer><div class="wrap fg"><div><b>Selezione Auto S.p.A.</b>Via delle Repubbliche Marinare 2, Napoli<br>P.IVA 06196971219</div><div><b>Marchi</b>Mercedes-Benz, smart, Geely</div><div><b>Questa è una demo</b>Restyling dimostrativo non ufficiale realizzato da CarlHost. Marchi e immagini appartengono ai rispettivi titolari. Pagina non indicizzata.</div></div></footer>
+
 <script>
-const S=[["Napoli","Mercedes-Benz e smart Center · Via delle Repubbliche Marinare 2","081 243 5111"],["Napoli Geely","Via delle Repubbliche Marinare 4","081 244 9643"],["Napoli Service","Via Stefano Barbato 4","081 610 0406"],["Caserta","Mercedes-Benz e smart Center · Via Provinciale Appia, loc. Ponteselice","0823 210 531"],["Salerno","Via San Leonardo 151","089 2093391"]];
-document.getElementById("sl").innerHTML=S.map(s=>`<div class="sd"><b>${s[0]}</b><span>${s[1]}</span><a href="tel:+39${s[2].replace(/\s/g,"")}">${s[2]}</a><a class="m" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Selezione Auto "+s[1].split("·").pop()+" "+s[0].split(" ")[0])}">Mappa</a></div>`).join("");
-let b="Mercedes-Benz",s="Napoli",w="un preventivo";
-function upd(){const t=`Salve, vorrei ${w} per ${b} presso la sede di ${s}.`;document.getElementById("bub").textContent=t;document.getElementById("go").href="https://wa.me/393459756614?text="+encodeURIComponent(t);}
-[["cB",v=>b=v],["cS",v=>s=v],["cW",v=>w=v]].forEach(([id,f])=>document.getElementById(id).addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;x.parentNode.querySelectorAll("button").forEach(y=>y.classList.toggle("on",y===x));f(x.textContent);upd();}));upd();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
-document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const M=[["Classe A","Compatta","a"],["CLA","Coupé 4 porte","cla"],["Classe C","Berlina","c"],["Classe E","Berlina","e"],["Classe S","Ammiraglia","s"],["GLA","SUV compatto","gla"],["GLC","SUV","glc"],["GLE","SUV","gle"],["Classe G","Fuoristrada","g"],["EQS SUV","100% elettrica","eqs"],["CLE Cabriolet","Cabriolet","cle"],["SL","Roadster","sl"],["Mercedes-AMG GT","Coupé 4 porte","amggt"],["Classe V","Monovolume","v"]];
+const S=[["Napoli","Mercedes-Benz e smart Center","Via delle Repubbliche Marinare 2","081 243 5111"],["Napoli Geely","Showroom Geely","Via delle Repubbliche Marinare 4","081 244 9643"],["Napoli Service","Officina","Via Stefano Barbato 4","081 610 0406"],["Caserta","Mercedes-Benz e smart Center","Via Provinciale Appia, loc. Ponteselice","0823 210 531"],["Salerno","Mercedes-Benz","Via San Leonardo 151","089 2093391"]];
+const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>',chev='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>';
+function DD(el,opts,val,onch,sub,img){const id=el.id+"L";
+ el.innerHTML=`<button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false" aria-controls="${id}"><small>${el.dataset.label}</small><b></b>${chev}</button><ul class="ddl" role="listbox" id="${id}">${opts.map((o,i)=>`<li role="option" aria-selected="false">${img&&img[i]?`<img src="img/${img[i]}.webp" alt="" loading="lazy">`:""}<span>${o}</span>${sub&&sub[i]?`<em>${sub[i]}</em>`:""}${chk}</li>`).join("")}</ul>`;
+ const b=el.querySelector(".ddb"),li=[...el.querySelectorAll("li")];let cur=Math.max(0,opts.indexOf(val)),act=cur;
+ const set=(i,f)=>{cur=i;li.forEach((x,k)=>x.setAttribute("aria-selected",k===i));b.querySelector("b").textContent=opts[i];if(f)onch(opts[i],i)};
+ const hi=i=>{act=(i+li.length)%li.length;li.forEach((x,k)=>x.classList.toggle("act",k===act));li[act].scrollIntoView({block:"nearest"})};
+ const open=o=>{$$(".dd.open").forEach(d=>{if(d!==el){d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")}});el.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)hi(cur)};
+ b.onclick=()=>open(!el.classList.contains("open"));
+ b.onkeydown=e=>{const o=el.classList.contains("open");if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!o)open(true);else hi(act+(e.key==="ArrowDown"?1:-1))}else if((e.key==="Enter"||e.key===" ")&&o){e.preventDefault();set(act,true);open(false)}else if(e.key==="Escape")open(false)};
+ li.forEach((x,k)=>{x.onclick=()=>{set(k,true);open(false);b.focus()};x.onmousemove=()=>hi(k)});set(cur,false);return{set:v=>{const i=opts.indexOf(v);if(i>=0)set(i,false)}}}
+document.addEventListener("click",e=>{if(!e.target.closest(".dd"))$$(".dd.open").forEach(d=>{d.classList.remove("open");d.querySelector(".ddb").setAttribute("aria-expanded","false")})});
+const nav=$("#nav"),db=$(".demo");
+function onS(){const y=scrollY;nav.style.top=Math.max(0,db.offsetHeight-y)+"px";nav.classList.toggle("solid",y>40)}
+addEventListener("scroll",onS,{passive:true});onS();
+$("#burger").onclick=()=>{const o=nav.classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)};
+$$("#menu a").forEach(a=>a.onclick=()=>nav.classList.remove("open"));
+
+const mimg=$("#mimg");let md;
+function showM(i){const m=M[i];$("#mname").innerHTML=`${m[0]}<small>${m[1]}</small>`;mimg.classList.add("out");setTimeout(()=>{mimg.src=`img/m_${m[2]}.webp`;mimg.alt="Mercedes-Benz "+m[0];mimg.classList.remove("out");mimg.classList.add("pre");requestAnimationFrame(()=>requestAnimationFrame(()=>mimg.classList.remove("pre")))},250);
+ $("#mwa").href=`https://wa.me/393459756614?text=${encodeURIComponent(`Buongiorno, vorrei un preventivo per una Mercedes-Benz ${m[0]}.`)}`;md&&md.set(m[0])}
+md=DD($("#ddM"),M.map(m=>m[0]),"Classe E",(v,i)=>showM(i),M.map(m=>m[1]),M.map(m=>"m_"+m[2]));showM(3);
+$("#range").innerHTML=M.map((m,i)=>`<a class="rc rv" href="https://wa.me/393459756614?text=${encodeURIComponent(`Buongiorno, vorrei informazioni sulla Mercedes-Benz ${m[0]}.`)}" target="_blank" rel="noopener"><img src="img/m_${m[2]}.webp" alt="Mercedes-Benz ${m[0]}" loading="lazy"><b>${m[0]}</b><span>${m[1]}</span></a>`).join("");
+$("#sedil").innerHTML=S.map(s=>`<article class="sd rv"><h3>${s[0]}</h3><p>${s[1]}</p><p>${s[2]}</p><div class="ln"><a href="tel:+39${s[3].replace(/\s/g,"")}">${s[3]}</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Selezione Auto "+s[2]+" "+s[0].split(" ")[0])}" target="_blank" rel="noopener">Indicazioni</a></div></article>`).join("");
+const BR=["Mercedes-Benz","smart","Geely"],RQ=["Un preventivo","Un test drive","Un appuntamento in officina"],SE=["Napoli","Caserta","Salerno"];let b=0,r=0,s=0;
+function up(){const t=[`Buongiorno, vorrei un preventivo ${BR[b]} presso la sede di ${SE[s]}.`,`Buongiorno, vorrei prenotare un test drive ${BR[b]} presso la sede di ${SE[s]}.`,`Buongiorno, vorrei un appuntamento in officina per la mia ${BR[b]}, sede di ${SE[s]}.`][r];$("#bubble").textContent=t;$("#send").href="https://wa.me/393459756614?text="+encodeURIComponent(t)}
+DD($("#ddB"),BR,BR[0],(v,i)=>{b=i;up()});DD($("#ddR"),RQ,RQ[0],(v,i)=>{r=i;up()});DD($("#ddS"),SE,SE[0],(v,i)=>{s=i;up()});up();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+$$(".rv").forEach(e=>io.observe(e));
 </script>
+
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from "three";
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const canvas=document.getElementById("gl");
-let r;try{r=new THREE.WebGLRenderer({canvas,antialias:true});}catch(e){}
-if(r){
-r.setPixelRatio(Math.min(devicePixelRatio,1.75));r.setClearColor(0xEAF1F5,1);
-const scene=new THREE.Scene();scene.fog=new THREE.Fog(0xEAF1F5,40,120);
-const cam=new THREE.PerspectiveCamera(38,1,.1,300);
-scene.add(new THREE.HemisphereLight(0xffffff,0x9fb3c2,1.4));const sun=new THREE.DirectionalLight(0xfff1d6,2.2);sun.position.set(30,30,10);scene.add(sun);
-// low-poly sea
-const seaG=new THREE.PlaneGeometry(200,200,80,80);seaG.rotateX(-Math.PI/2);const sp=seaG.attributes.position;const base=sp.array.slice();
-const sea=new THREE.Mesh(seaG,new THREE.MeshStandardMaterial({color:0x2F6FA0,flatShading:true,roughness:.35,metalness:.1}));scene.add(sea);
-// land arc (coast) and Vesuvius
-function hill(x,z){const vx=x-12,vz=z+26;const d=Math.hypot(vx,vz);let h=Math.max(0,1-d/16)*14;h-=Math.max(0,1-d/2.6)*3.2;
- const sx=x-8,sz=z+30;const ds=Math.hypot(sx,sz);h=Math.max(h,Math.max(0,1-ds/14)*10.5);
- const coast=z+18+Math.sin(x*.08)*4+(x>20?-(x-20)*.55:0);h+=coast<0?Math.min(6,-coast*.35)*(.6+.4*Math.sin(x*.7)*Math.cos(z*.5)):-1;
- if(x>34){h+=Math.max(0,(x-34))*.25;} return h;}
-const lg=new THREE.PlaneGeometry(160,90,90,50);lg.rotateX(-Math.PI/2);lg.translate(0,0,-30);const lp=lg.attributes.position;
-for(let i=0;i<lp.count;i++){const x=lp.getX(i),z=lp.getZ(i);lp.setY(i,hill(x,z));}
-lg.computeVertexNormals();
-const cols=[];const c=new THREE.Color();for(let i=0;i<lp.count;i++){const y=lp.getY(i);if(y<.3)c.set(0xd9c79a);else if(y<4)c.set(0x7c8f5a);else if(y<9)c.set(0x6c6a5a);else c.set(0x5a5552);cols.push(c.r,c.g,c.b);}
-lg.setAttribute("color",new THREE.Float32BufferAttribute(cols,3));
-scene.add(new THREE.Mesh(lg,new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.9})));
-// town (pastel boxes along the shore)
-const pal=[0xE3B23C,0xD9826A,0xF1E6D2,0xC9A27A,0xE7CF9A,0xB4C7D3];const tb=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshStandardMaterial({flatShading:true,roughness:.8}),700);
-const m4=new THREE.Matrix4(),q=new THREE.Quaternion(),s3=new THREE.Vector3(),p3=new THREE.Vector3();let k=0;
-for(let i=0;i<4000&&k<700;i++){const x=-60+Math.random()*80,z=-18-Math.random()*14+Math.sin(x*.08)*4;const y=hill(x,z);if(y<.4||y>5)continue;const h=.8+Math.random()*2.2;s3.set(.8+Math.random()*.9,h,.8+Math.random()*.9);p3.set(x,y+h/2-.2,z);q.setFromAxisAngle(new THREE.Vector3(0,1,0),Math.random()*.6);m4.compose(p3,q,s3);tb.setMatrixAt(k,m4);c.set(pal[k%pal.length]);tb.setColorAt(k,c);k++;}
-tb.count=k;scene.add(tb);
-// sailboats
-const boats=[];for(let i=0;i<9;i++){const g=new THREE.Group();const hull=new THREE.Mesh(new THREE.BoxGeometry(1.4,.3,.5),new THREE.MeshStandardMaterial({color:0xffffff,flatShading:true}));hull.position.y=.15;g.add(hull);
- const sail=new THREE.Mesh(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,.3,0),new THREE.Vector3(0,2.4,0),new THREE.Vector3(.9,.3,0)]),new THREE.MeshStandardMaterial({color:i%3?0xffffff:0xE3B23C,side:THREE.DoubleSide,flatShading:true}));sail.geometry.computeVertexNormals();g.add(sail);
- g.position.set(-40+Math.random()*70,0,-8+Math.random()*28);g.rotation.y=Math.random()*6;scene.add(g);boats.push({g,sp:.2+Math.random()*.4,ph:Math.random()*6});}
-function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<760?55:38;cam.updateProjectionMatrix();}
-addEventListener("resize",resize);resize();
-let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
-const clock=new THREE.Clock();
-function frame(){const t=reduce?0:clock.getElapsedTime();
- for(let i=0;i<sp.count;i++){const x=base[i*3],z=base[i*3+2];sp.setY(i,Math.sin(x*.35+t*.9)*.18+Math.cos(z*.3+t*.7)*.14);}sp.needsUpdate=true;seaG.computeVertexNormals();
- boats.forEach(b=>{b.g.position.x+=Math.cos(b.g.rotation.y)*b.sp*.016;b.g.position.z-=Math.sin(b.g.rotation.y)*b.sp*.016;b.g.position.y=Math.sin(t*1.4+b.ph)*.12;b.g.rotation.z=Math.sin(t+b.ph)*.06;if(Math.abs(b.g.position.x)>60)b.g.rotation.y+=Math.PI;});
- const a=reduce?0:Math.sin(t*.05)*.18;cam.position.set(-14+Math.sin(a)*20+mx*3,9+my*-2,34+Math.cos(a)*4);cam.lookAt(6,3.5,-20);
- r.render(scene,cam);requestAnimationFrame(frame);}
-frame();
+const cv=document.getElementById("gl"),hero=document.getElementById("hero");
+let R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:"high-performance"})}catch(e){}
+if(R){
+const mob=()=>innerWidth<820;
+R.setPixelRatio(Math.min(devicePixelRatio,mob()?1.5:1.75));R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x0a0e18);
+const cam=new THREE.PerspectiveCamera(62,1,.1,600);
+/* dusk sky seen through the glass */
+const SKY={t:{value:0}};
+const skyM=new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:SKY,
+ vertexShader:`varying vec3 vW;void main(){vW=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(vW,1.);gl_Position.z=gl_Position.w;}`,
+ fragmentShader:`varying vec3 vW;void main(){vec3 d=normalize(vW-cameraPosition);float h=max(d.y,0.);vec3 c=mix(vec3(.95,.62,.42),vec3(.32,.36,.62),smoothstep(.0,.5,h));c=mix(c,vec3(.08,.1,.25),smoothstep(.5,1.,h));gl_FragColor=vec4(c,1.);
+#include <colorspace_fragment>
+}`});
+scene.add(new THREE.Mesh(new THREE.SphereGeometry(400,48,24),skyM));
+/* materials */
+const iron=new THREE.MeshStandardMaterial({color:0x2a3133,metalness:.75,roughness:.45});
+const glass=new THREE.MeshPhysicalMaterial({color:0xbfd3e6,metalness:0,roughness:.08,transparent:true,opacity:.16,side:THREE.DoubleSide,depthWrite:false,envMapIntensity:1});
+/* facade texture: neoclassical stone with arches */
+function facade(){const c=document.createElement("canvas");c.width=1024;c.height=768;const x=c.getContext("2d");
+ const g=x.createLinearGradient(0,0,0,768);g.addColorStop(0,"#cbb79a");g.addColorStop(1,"#b19b7d");x.fillStyle=g;x.fillRect(0,0,1024,768);
+ for(let i=0;i<4;i++){const X=i*256;x.fillStyle="rgba(255,240,215,.35)";x.fillRect(X+4,0,22,768);x.fillRect(X+230,0,22,768);
+  x.fillStyle="#2b2219";x.beginPath();x.moveTo(X+64,640);x.lineTo(X+64,450);x.arc(X+128,450,64,Math.PI,0);x.lineTo(X+192,640);x.fill();
+  const wg=x.createLinearGradient(0,400,0,640);wg.addColorStop(0,"rgba(255,196,120,.95)");wg.addColorStop(1,"rgba(255,160,80,.7)");x.fillStyle=wg;x.beginPath();x.moveTo(X+72,632);x.lineTo(X+72,452);x.arc(X+128,452,56,Math.PI,0);x.lineTo(X+184,632);x.fill();
+  x.fillStyle="#3a2e22";x.fillRect(X+84,150,88,150);x.fillStyle="rgba(255,205,140,.85)";x.fillRect(X+92,158,72,134);x.fillStyle="rgba(240,226,200,.8)";x.fillRect(X+76,130,104,14);x.fillRect(X+70,306,116,10)}
+ x.fillStyle="rgba(240,226,200,.85)";x.fillRect(0,350,1024,18);x.fillRect(0,40,1024,14);x.fillRect(0,680,1024,16);
+ const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=THREE.RepeatWrapping;t.anisotropy=8;return t}
+const FT=facade();
+const facadeM=new THREE.MeshStandardMaterial({map:FT,roughness:.85,emissive:0xffffff,emissiveMap:FT,emissiveIntensity:.18});
+/* geometry: crossing dome on a drum, four glass barrel-vaulted arms */
+const RD=16,DRUM=6,SPR=20,ARM=60,RV=7.5,FH=SPR;
+const gal=new THREE.Group();scene.add(gal);
+/* dome ribs + rings */
+for(let i=0;i<24;i++){const a=i/24*Math.PI*2;const rib=new THREE.Mesh(new THREE.TorusGeometry(RD,.12,6,48,Math.PI/2),iron);rib.rotation.y=a;rib.position.y=SPR+DRUM;gal.add(rib)}
+for(let k=1;k<7;k++){const el=k/7*Math.PI/2;const r=RD*Math.cos(el),y=SPR+DRUM+RD*Math.sin(el);const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.1,6,96),iron);ring.rotation.x=Math.PI/2;ring.position.y=y;gal.add(ring)}
+const dg=new THREE.Mesh(new THREE.SphereGeometry(RD-.05,64,24,0,Math.PI*2,0,Math.PI/2),glass);dg.position.y=SPR+DRUM;gal.add(dg);
+/* lantern */
+const lan=new THREE.Mesh(new THREE.CylinderGeometry(1.6,1.6,2.4,24,1,true),iron);lan.position.y=SPR+DRUM+RD+.6;gal.add(lan);
+/* drum with windows */
+const drumT=facade();drumT.repeat.set(6,1);const drum=new THREE.Mesh(new THREE.CylinderGeometry(RD,RD,DRUM,64,1,true),new THREE.MeshStandardMaterial({map:drumT,side:THREE.BackSide,roughness:.85,emissive:0xffffff,emissiveMap:drumT,emissiveIntensity:.2}));drum.position.y=SPR+DRUM/2;gal.add(drum);
+for(const y of[SPR,SPR+DRUM]){const r=new THREE.Mesh(new THREE.TorusGeometry(RD,.35,8,96),new THREE.MeshStandardMaterial({color:0xd9c7a8,roughness:.7}));r.rotation.x=Math.PI/2;r.position.y=y;gal.add(r)}
+/* arms */
+for(let k=0;k<4;k++){const arm=new THREE.Group();arm.rotation.y=k*Math.PI/2;gal.add(arm);
+ for(let z=RD;z<ARM;z+=2.4){const rib=new THREE.Mesh(new THREE.TorusGeometry(RV,.1,6,32,Math.PI),iron);rib.position.set(0,SPR,z);arm.add(rib)}
+ for(let z=RD;z<ARM;z+=4.8){const pur=new THREE.Mesh(new THREE.BoxGeometry(.08,.08,4.8),iron);for(let j=1;j<6;j++){const a=j/6*Math.PI;const p=pur.clone();p.position.set(Math.cos(a)*RV,SPR+Math.sin(a)*RV,z+2.4);arm.add(p)}}
+ const vg=new THREE.Mesh(new THREE.CylinderGeometry(RV,RV,ARM-RD,48,1,true,-Math.PI/2,Math.PI),glass);vg.rotation.x=-Math.PI/2;vg.position.set(0,SPR,(ARM+RD)/2);arm.add(vg);
+ for(const sx of[-1,1]){const t=FT.clone();t.needsUpdate=true;t.repeat.set((ARM-RD)/9,1);const m=new THREE.MeshStandardMaterial({map:t,roughness:.85,emissive:0xffffff,emissiveMap:t,emissiveIntensity:.18});
+  const f=new THREE.Mesh(new THREE.PlaneGeometry(ARM-RD,FH),m);f.position.set(sx*RV,FH/2,(ARM+RD)/2);f.rotation.y=-sx*Math.PI/2;arm.add(f)}}
+/* corner facades closing the crossing */
+for(let k=0;k<4;k++){const a=k*Math.PI/2+Math.PI/4;const w=2*Math.sqrt(RD*RD-RV*RV)*.72;const t=FT.clone();t.needsUpdate=true;t.repeat.set(w/9,1);
+ const f=new THREE.Mesh(new THREE.PlaneGeometry(w,FH+DRUM*0),new THREE.MeshStandardMaterial({map:t,roughness:.85,emissive:0xffffff,emissiveMap:t,emissiveIntensity:.18}));const r=RD*.86;f.position.set(Math.sin(a)*r,FH/2,Math.cos(a)*r);f.rotation.y=a+Math.PI;gal.add(f)}
+/* floor with circular mosaic */
+const fc=document.createElement("canvas");fc.width=fc.height=2048;{const x=fc.getContext("2d");x.fillStyle="#d8ccb8";x.fillRect(0,0,2048,2048);const C=1024;
+ for(let i=0;i<18;i++){x.strokeStyle=i%3?"rgba(120,96,70,.35)":"rgba(70,58,46,.6)";x.lineWidth=i%3?3:7;x.beginPath();x.arc(C,C,200+i*46,0,7);x.stroke()}
+ for(let i=0;i<12;i++){x.save();x.translate(C,C);x.rotate(i/12*Math.PI*2);x.fillStyle=i%2?"rgba(150,120,80,.45)":"rgba(90,72,54,.45)";x.beginPath();x.moveTo(0,-200);x.lineTo(60,-560);x.lineTo(-60,-560);x.fill();x.restore()}
+ x.fillStyle="rgba(60,48,36,.7)";x.beginPath();x.arc(C,C,120,0,7);x.fill();
+ for(let gx=0;gx<2048;gx+=128){x.strokeStyle="rgba(110,90,66,.18)";x.lineWidth=2;x.beginPath();x.moveTo(gx,0);x.lineTo(gx,2048);x.moveTo(0,gx);x.lineTo(2048,gx);x.stroke()}}
+const flT=new THREE.CanvasTexture(fc);flT.colorSpace=THREE.SRGBColorSpace;flT.anisotropy=8;
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(ARM*2,ARM*2),new THREE.MeshStandardMaterial({map:flT,roughness:.25,metalness:.1}));floor.rotation.x=-Math.PI/2;scene.add(floor);
+/* lights */
+scene.add(new THREE.HemisphereLight(0x8fa3d6,0x3a2c1e,.9));
+const warm=new THREE.PointLight(0xffc98a,600,90,1.6);warm.position.set(0,10,0);scene.add(warm);
+const top=new THREE.DirectionalLight(0xffd6b0,1.2);top.position.set(-20,60,10);scene.add(top);
+/* lamp globes along the arms */
+const lc=document.createElement("canvas");lc.width=lc.height=64;{const q=lc.getContext("2d"),g=q.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,"rgba(255,240,210,1)");g.addColorStop(.25,"rgba(255,200,130,.7)");g.addColorStop(1,"rgba(255,170,90,0)");q.fillStyle=g;q.fillRect(0,0,64,64)}
+const LT=new THREE.CanvasTexture(lc);
+for(let k=0;k<4;k++)for(let z=RD+3;z<ARM;z+=7)for(const sx of[-1,1]){const s=new THREE.Sprite(new THREE.SpriteMaterial({map:LT,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));const a=k*Math.PI/2;const lx=sx*(RV-.8),lz=z;s.position.set(Math.cos(a)*lx+Math.sin(a)*lz,7,-Math.sin(a)*lx+Math.cos(a)*lz);s.scale.setScalar(2.2);scene.add(s)}
+
+let W=0,H=0;
+function size(){W=cv.clientWidth;H=cv.clientHeight;R.setSize(W,H,false);cam.aspect=W/H;cam.fov=mob()?72:62;cam.updateProjectionMatrix()}
+addEventListener("resize",size);new ResizeObserver(size).observe(cv);size();
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(hero);
+const t0=performance.now();let last=t0;const look=new THREE.Vector3();
+function frame(fd){const now=performance.now(),dt=fd??Math.min(.05,(now-last)/1000);last=now;let t=(now-t0)/1000;if(fd!=null){window.__ft=(window.__ft??t)+fd}if(window.__ft!=null)t=window.__ft;
+ const intro=Math.min(1,t/5),e=1-Math.pow(1-intro,3);
+ const yaw=t*.04+mx*.3,pitch=.18+e*.62-my*.1;
+ cam.position.set(Math.sin(t*.03)*2,1.7,8-e*6);
+ look.set(cam.position.x+Math.sin(yaw)*Math.cos(pitch)*10,cam.position.y+Math.sin(pitch)*10,cam.position.z-Math.cos(yaw)*Math.cos(pitch)*10);cam.lookAt(look);
+ R.render(scene,cam)}
+function loop(){if(vis)frame();requestAnimationFrame(loop)}
+loop();window.__g={frame};
 }
 </script>
 </body>
